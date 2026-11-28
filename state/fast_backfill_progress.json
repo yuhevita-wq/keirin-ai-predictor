@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "next_date": "2026-11-28",
-  "days_attempted": 1539,
-  "days_archived": 1427,
+  "next_date": "2026-11-29",
+  "days_attempted": 1540,
+  "days_archived": 1428,
   "days_failed": 112,
   "days_partial": 84,
   "failed_dates": [
@@ -15,8 +15,8 @@
     "2023-04-04"
   ],
   "last_batch": {
-    "from": "2026-11-27",
-    "to": "2026-11-27",
+    "from": "2026-11-28",
+    "to": "2026-11-28",
     "attempted": 1,
     "archived": 1,
     "partial": 0,
