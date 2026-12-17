@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-17",
+  "source": "netkeirin",
+  "status": "partial",
+  "races": 60,
+  "entries": 416,
+  "results": 414,
+  "errors": 0,
+  "exit_code": 0,
+  "source_report": {
+    "source": "netkeirin",
+    "date": "2026-12-17",
+    "discovered_races": 60,
+    "races": 60,
+    "entries": 416,
+    "results": 414,
+    "payouts": 54,
+    "ignored_other_date_races": 0,
+    "ignored_other_date_race_ids": [],
+    "errors": 0,
+    "pilot_limit": 0,
+    "missing_payout_races": 6,
+    "missing_races": [],
+    "program_errors": [],
+    "complete": false,
+    "status": "partial"
+  }
+}
